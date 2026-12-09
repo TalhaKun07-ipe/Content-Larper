@@ -1,0 +1,7 @@
+<!doctype html><style>body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+const q = new URLSearchParams(location.search); const files = await (await fetch('/files.json')).json();
+const m = await import(`/reels/${q.get('reel')}/scene.js`); const s = await m.default({ w: +q.get('w'), h: +q.get('h'), files, timeline: await fetch('/work/timeline.json').then((r) => r.ok ? r.json() : null) });
+window.duration = s.duration; window.draw = s.draw; window.ready = true; if (s.shots) console.log('shots', s.shots.join(' '));
+</script>

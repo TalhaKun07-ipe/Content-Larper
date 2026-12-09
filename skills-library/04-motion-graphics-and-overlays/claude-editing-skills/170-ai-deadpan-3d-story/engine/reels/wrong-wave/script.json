@@ -1,0 +1,19 @@
+{
+  "title": "Waved at the wrong person",
+  "voice": "en-US-ChristopherNeural", "rate": "-2%", "lead": 0.25,
+  "lines": [
+    {"id": "hook",    "text": "If you wave back at someone who wasn't waving at you,", "gap": 0.12},
+    {"id": "hair",    "text": "most people just fix their hair.", "gap": 0.65},
+    {"id": "mistake", "text": "That's a mistake.", "gap": 0.75},
+    {"id": "know",    "text": "You see, now two people know.", "gap": 0.8},
+    {"id": "steps",   "text": "There are three steps.", "gap": 0.55},
+    {"id": "arm",     "text": "First, keep your arm up.", "gap": 0.7},
+    {"id": "statue",  "text": "You weren't waving. You're a statue.", "gap": 1.0},
+    {"id": "plaque",  "text": "Second, let the city put up a plaque.", "gap": 0.55},
+    {"id": "nobody",  "text": "Nobody questions a plaque.", "gap": 1.15},
+    {"id": "wait",    "text": "Third, wait sixty years.", "gap": 1.5},
+    {"id": "back",    "text": "One day, she'll come back.", "gap": 0.6},
+    {"id": "wave",    "text": "And she'll wave.", "gap": 1.35},
+    {"id": "not",     "text": "Not at you.", "gap": 2.0}
+  ]
+}

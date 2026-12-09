@@ -1,0 +1,21 @@
+# Skills Library Catalog (On-Demand Loading)
+
+> **Rule:** Never load all skills at once. Identify the user's request type below, open ONLY the matching folder, and read the 1–3 relevant `SKILL.md` files (or sub-skills) for that task.
+
+| Request Type | Skill Folder | Included Skills & Source | When to Use |
+| :--- | :--- | :--- | :--- |
+| **1. YouTube Research, Ideas & Outliers** | `skills-library/01-research-and-strategy/` | 18 skills from `TubeLabHQ/youtube-research-skills`: `video-ideation`, `title-formulas`, `thumbnail-concepts`, `script-breakdown`, `comment-mining`, `niche-finder`, `niche-validator`, `niche-bending`, `niche-watchlist`, `reverse-engineer-channel`, `reverse-engineer-niche`, `trend-report`, `audit-channel-risk`, `roast-channel`, `revenue-maxxing`, `sponsor-finder`, `sponsorship-prospecting`, `tubelab-mcp` | Brainstorming video topics, testing angles for BUET/study/yapping videos, crafting hooks, titles, thumbnails, or analyzing outliers. |
+| **2. Long-Form Video Editing & Audio** | `skills-library/02-long-form-editing/` | `ytb-edit-kit/` (`about-me`, `design-system`, `edit`, `script-and-audio`), `hyperframes/` (9 skills), plus `audio-mixing`, `captions-subtitles`, `ffmpeg-essentials`, `moviepy-python-video`, `platform-export`, `screen-recording-demos`, `thumbnails`, `video-editing-router`, `video-planning`, `video-qa`, `voiceover-tts` | Editing full YouTube videos (talking-head rants, study tutorials, screen demos, voiceover essays), tightening silence, audio mixing, HyperFrames code edits, QA, and 16:9 export. |
+| **3. Short-Form, Reels & Auto-Clipping** | `skills-library/03-short-form-and-clipping/` | `autoclip`, `product-board`, `template-cloner` (`zhouxiaoka/autoclip`), plus `vertical-shorts` (`agents-video-editing-skills`) | Extracting viral 9:16 Shorts/Reels from long yapping/study videos, reframing vertical cuts, and short-form hook pacing. |
+| **4. Motion Graphics, Captions & Visual Presets** | `skills-library/04-motion-graphics-and-overlays/` | `remotion-ffmpeg-skill/`, `remotion/` (14 skills from `remotion-dev/skills`), `motion-design-craft`, `remotion-programmatic-video`, plus `claude-editing-skills/` (87 presets indexed in `claude-editing-skills/INDEX.md`) | Adding animated captions, lower thirds, callouts, diagrams, kinetic typography, or compositing Remotion motion graphics onto real footage via FFmpeg. **Always read `claude-editing-skills/INDEX.md` first before picking a preset.** |
+| **5. Faceless & AI-Generated Videos** | `skills-library/05-faceless-and-ai-video/` | `ai-antigravity-video-skill/` (`SKILL.md`, `scripts/`, `styles/`) | Building faceless explainer/story videos or AI-assembled visual sequences without camera footage. |
+| **6. Creative Direction, Brand & Grilling** | `skills-library/06-creative-direction-and-grilling/` | `grill-me/` (`mattpocock/skills`) + `.agents/skills/grill-me/` | Interviewing the creator relentlessly with interactive choices (`ask_question`) to define brand identity, video concepts, script clarity, or creative direction without guessing. |
+| **7. YouTube Marketing, SEO, Retention & Growth** | `skills-library/07-marketing-and-growth/` | `claude-youtube/` (`SKILL.md`, 14 `sub-skills/`, `references/`, `templates/`, `execution/`) + `youtube-automation-agent/` (`SKILL.md` workflow patterns) | Packaging finished edits (SEO descriptions, chapters, tags, CTR thumbnails, retention hooks), content calendar planning, channel audits, and Shorts repurposing strategy. |
+| **8. Channel Ops, Draft Uploads & Studio Analytics** | `skills-library/08-channel-ops-and-uploading/` | `youtube-uploader-mcp/` docs + `yt-studio-mcp/` docs (MCP servers staged in `mcps/`) | Uploading finished videos **as `private`/`unlisted` drafts**, setting thumbnails/captions/playlists, pulling CTR/retention analytics, and auditing comments. |
+
+---
+
+## 3-Agent Role Mapping (See `channel/AGENT_WORKFLOW.md`)
+- **Video Editor Agent:** `02-long-form-editing`, `03-short-form-and-clipping`, `04-motion-graphics-and-overlays`, `05-faceless-and-ai-video`
+- **Marketing & Growth Agent:** `01-research-and-strategy`, `07-marketing-and-growth`, `06-creative-direction-and-grilling`
+- **Channel Handler / Ops Agent:** `08-channel-ops-and-uploading` + `mcps/` + `channel/`

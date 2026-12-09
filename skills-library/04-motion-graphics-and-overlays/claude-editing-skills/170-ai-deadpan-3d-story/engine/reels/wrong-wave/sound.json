@@ -1,0 +1,17 @@
+{
+  "beds": [
+    {"type": "plaza", "from": 0, "to": "statue.start-0.25", "gain": 0.55},
+    {"type": "rain", "from": "statue.start-0.25", "to": "plaque.start-0.2", "gain": 0.6},
+    {"type": "crowd", "from": "plaque.start-0.2", "to": "nobody.start-0.12", "gain": 0.5},
+    {"type": "plaza", "from": "nobody.start-0.12", "to": "wait.start-0.15", "gain": 0.45},
+    {"type": "time", "from": "wait.start-0.15", "to": "back.start-0.2", "gain": 0.5},
+    {"type": "dusk", "from": "back.start-0.2", "to": "end", "gain": 0.5}
+  ],
+  "hits": [
+    {"synth": "thud", "at": "statue.start-0.2", "gain": 0.5},
+    {"synth": "whoosh", "at": "plaque.5", "gain": 0.45},
+    {"synth": "riser", "at": "wait.1", "gain": 0.3},
+    {"synth": "pop", "at": "wave.end+0.15", "gain": 0.35},
+    {"synth": "sting", "at": "not.end+0.1", "gain": 0.55}
+  ]
+}

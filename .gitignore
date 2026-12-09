@@ -1,0 +1,35 @@
+# Exclude all personal video projects & raw media (keep only _template)
+projects/*
+!projects/_template/
+!projects/_template/**
+
+# Large media & rendered assets
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.mp3
+*.m4a
+*.wav
+*.flac
+!sfx/*.wav
+!sfx/*.mp3
+
+# Secrets, OAuth credentials & MCP caches
+.env
+.env.*
+*client_secret*.json
+*credentials*.json
+.youtube_uploader_channels_cache
+token*.json
+
+# Python / Node / OS / temp artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+_tmp_clones*/
+.DS_Store
+Thumbs.db
